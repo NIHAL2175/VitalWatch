@@ -1,0 +1,283 @@
+<mxfile host="app.diagrams.net" agent="OpenAI">
+  <diagram id="vitalwatch-chen-connected" name="VitalWatch Chen ER Diagram">
+    <mxGraphModel dx="3095" dy="1530" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#123b66;strokeColor=#123b66;strokeWidth=2;fontColor=#ffffff;fontSize=28;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;VitalWatch – Chen Entity Relationship Diagram&lt;/b&gt;" vertex="1">
+          <mxGeometry height="78" width="1400" x="650" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_ward" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2.5;fontColor=#0f172a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" value="&lt;b&gt;WARD&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="180" x="220" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_patient" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2.5;fontColor=#0f172a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" value="&lt;b&gt;PATIENT&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="1120" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_device" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2.5;fontColor=#0f172a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" value="&lt;b&gt;DEVICE&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="180" x="2050" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_alert" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2.5;fontColor=#0f172a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" value="&lt;b&gt;ALERT&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="180" x="500" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_care" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2.5;fontColor=#0f172a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" value="&lt;b&gt;CARE TEAM&lt;br/&gt;ASSIGNMENT&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="300" x="1120" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_vital" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2.5;fontColor=#0f172a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" value="&lt;b&gt;VITAL READING&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="220" x="2050" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_ward_patient" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#c2410c;strokeWidth=2.3;fontColor=#9a3412;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;assigned to&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="690" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_patient_device" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#c2410c;strokeWidth=2.3;fontColor=#9a3412;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;uses&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="1615" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_patient_alert" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#c2410c;strokeWidth=2.3;fontColor=#9a3412;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;triggers&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="720" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_patient_care" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#c2410c;strokeWidth=2.3;fontColor=#9a3412;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;assigned&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="1195" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_device_vital" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#c2410c;strokeWidth=2.3;fontColor=#9a3412;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;generates&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="2065" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_ward_1" edge="1" parent="1" source="ent_ward" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rel_ward_patient" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_ward_2" edge="1" parent="1" source="rel_ward_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ent_patient" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_device_1" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rel_patient_device" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_device_2" edge="1" parent="1" source="rel_patient_device" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ent_device" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_alert_1" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=0.1;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="rel_patient_alert" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_alert_2" edge="1" parent="1" source="rel_patient_alert" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="ent_alert" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_care_1" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rel_patient_care" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_care_2" edge="1" parent="1" source="rel_patient_care" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ent_care" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_vital_1" edge="1" parent="1" source="ent_device" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rel_device_vital" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rline_vital_2" edge="1" parent="1" source="rel_device_vital" style="edgeStyle=none;html=1;rounded=0;strokeColor=#1e293b;strokeWidth=2.5;startArrow=none;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ent_vital" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="card_wp_1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="470" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="card_wp_n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;N&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="1030" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="card_pd_1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="1390" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="card_pd_n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;N&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="1940" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="card_pa_1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="1030" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="card_pa_n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;N&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="600" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="card_pc_1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="1250" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="card_pc_n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;N&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="1250" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="card_dv_1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="2180" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="card_dv_n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;N&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="36" x="2180" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_ward_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;strokeWidth=2;fontColor=#78350f;fontSize=15;align=center;verticalAlign=middle;" value="&lt;u&gt;WardID&lt;/u&gt; &lt;b&gt;(PK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="150" x="80" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_ward_id" edge="1" parent="1" source="ent_ward" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.15;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="attr_ward_id" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_ward_name" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="WardName" vertex="1">
+          <mxGeometry height="58" width="160" x="410" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_ward_name" edge="1" parent="1" source="ent_ward" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="attr_ward_name" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_patient_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;strokeWidth=2;fontColor=#78350f;fontSize=15;align=center;verticalAlign=middle;" value="&lt;u&gt;PatientID&lt;/u&gt; &lt;b&gt;(PK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="170" x="1135" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_patient_id" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="attr_patient_id" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_patient_first" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="FirstName" vertex="1">
+          <mxGeometry height="58" width="150" x="875" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_patient_first" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.15;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="attr_patient_first" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_patient_last" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="LastName" vertex="1">
+          <mxGeometry height="58" width="150" x="1415" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_patient_last" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=1;exitY=0.15;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="attr_patient_last" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_patient_ward" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="WardID" vertex="1">
+          <mxGeometry height="58" width="150" x="875" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_patient_ward" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.05;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="attr_patient_ward" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_patient_status" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="Status" vertex="1">
+          <mxGeometry height="58" width="150" x="1415" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_patient_status" edge="1" parent="1" source="ent_patient" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=1;exitY=0.05;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="attr_patient_status" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_device_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;strokeWidth=2;fontColor=#78350f;fontSize=15;align=center;verticalAlign=middle;" value="&lt;u&gt;DeviceID&lt;/u&gt; &lt;b&gt;(PK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="155" x="1960" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_device_id" edge="1" parent="1" source="ent_device" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.2;exitY=0;exitDx=0;exitDy=0;entryX=0.8;entryY=1;entryDx=0;entryDy=0;" target="attr_device_id" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_device_patient" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=2;fontColor=#065f46;fontSize=15;align=center;verticalAlign=middle;" value="&lt;b&gt;PatientID (FK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="175" x="2225" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_device_patient" edge="1" parent="1" source="ent_device" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.85;exitY=0;exitDx=0;exitDy=0;entryX=0.2;entryY=1;entryDx=0;entryDy=0;" target="attr_device_patient" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_device_type" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="DeviceType" vertex="1">
+          <mxGeometry height="58" width="160" x="1830" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_device_type" edge="1" parent="1" source="ent_device" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="attr_device_type" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_device_status" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="Status" vertex="1">
+          <mxGeometry height="58" width="145" x="2290" y="517" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_device_status" edge="1" parent="1" source="ent_device" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" target="attr_device_status" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_alert_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;strokeWidth=2;fontColor=#78350f;fontSize=15;align=center;verticalAlign=middle;" value="&lt;u&gt;AlertID&lt;/u&gt; &lt;b&gt;(PK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="170" x="270" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_alert_id" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" x="-0.0022" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="1270" />
+            </Array>
+            <mxPoint x="660" y="1420" as="sourcePoint" />
+            <mxPoint x="430" y="1182.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="attr_alert_patient" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=2;fontColor=#065f46;fontSize=15;align=center;verticalAlign=middle;" value="&lt;b&gt;PatientID (FK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="55" width="170" x="100" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_alert_patient" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="attr_alert_patient" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="1420" as="sourcePoint" />
+            <mxPoint x="220" y="1182.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="attr_alert_severity" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="Severity" vertex="1">
+          <mxGeometry height="55" width="170" x="30" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_alert_severity" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;" target="attr_alert_severity" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="590" y="1420" as="sourcePoint" />
+            <mxPoint x="110" y="1252.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="attr_alert_triggered" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="TriggeredAt" vertex="1">
+          <mxGeometry height="55" width="170" x="80" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_alert_triggered" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;" target="attr_alert_triggered" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="1455" as="sourcePoint" />
+            <mxPoint x="70" y="1427.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="attr_alert_status" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="Status" vertex="1">
+          <mxGeometry height="55" width="170" x="120" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_alert_status" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="attr_alert_status" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="1490" as="sourcePoint" />
+            <mxPoint x="250.00000000000023" y="1572.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="attr_alert_ack" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="AcknowledgedBy" vertex="1">
+          <mxGeometry height="55" width="185" x="210" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_alert_ack" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="attr_alert_ack" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675" y="1490" as="sourcePoint" />
+            <mxPoint x="390" y="1652.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="attr_care_assignment_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;strokeWidth=2;fontColor=#78350f;fontSize=15;align=center;verticalAlign=middle;" value="&lt;u&gt;AssignmentID&lt;/u&gt; &lt;b&gt;(PK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="180" x="875" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_care_assignment_id" edge="1" parent="1" source="ent_care" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="attr_care_assignment_id" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_care_patient" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=2;fontColor=#065f46;fontSize=15;align=center;verticalAlign=middle;" value="&lt;b&gt;PatientID (FK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="180" x="875" y="1375" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_care_patient" edge="1" parent="1" source="ent_care" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="attr_care_patient" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_care_nurse" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="NurseID" vertex="1">
+          <mxGeometry height="58" width="150" x="875" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_care_nurse" edge="1" parent="1" source="ent_care" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;" target="attr_care_nurse" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_care_from" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="AssignedFrom" vertex="1">
+          <mxGeometry height="58" width="180" x="1500" y="1342" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_care_from" edge="1" parent="1" source="ent_care" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="attr_care_from" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_vital_reading_id" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#b45309;strokeWidth=2;fontColor=#78350f;fontSize=15;align=center;verticalAlign=middle;" value="&lt;u&gt;ReadingID&lt;/u&gt; &lt;b&gt;(PK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="165" x="1820" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_vital_reading_id" edge="1" parent="1" source="ent_vital" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="attr_vital_reading_id" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_vital_device" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=2;fontColor=#065f46;fontSize=15;align=center;verticalAlign=middle;" value="&lt;b&gt;DeviceID (FK)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="170" x="1820" y="1375" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_vital_device" edge="1" parent="1" source="ent_vital" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="attr_vital_device" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_vital_type" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="VitalType" vertex="1">
+          <mxGeometry height="58" width="155" x="1820" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_vital_type" edge="1" parent="1" source="ent_vital" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;" target="attr_vital_type" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_vital_value" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="ReadingValue" vertex="1">
+          <mxGeometry height="58" width="180" x="2350" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_vital_value" edge="1" parent="1" source="ent_vital" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="attr_vital_value" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_vital_recorded" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;strokeWidth=1.8;fontColor=#0f172a;fontSize=15;align=center;verticalAlign=middle;" value="RecordedAt" vertex="1">
+          <mxGeometry height="58" width="170" x="2350" y="1445" as="geometry" />
+        </mxCell>
+        <mxCell id="attrline_vital_recorded" edge="1" parent="1" source="ent_vital" style="edgeStyle=none;html=1;rounded=0;strokeColor=#64748b;strokeWidth=2;startArrow=none;endArrow=none;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="attr_vital_recorded" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
