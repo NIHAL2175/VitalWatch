@@ -11,7 +11,9 @@ IF EXISTS (SELECT 1 FROM dbo.Ward)
    OR EXISTS (SELECT 1 FROM dbo.Alert)
    OR EXISTS (SELECT 1 FROM dbo.CareTeamAssignment)
 BEGIN
-    THROW 51000, 'Sample data was not inserted because one or more tables already contain rows. Use a fresh database or clear the sample tables first.', 1;
+    ;THROW 51000,
+        'Sample data was not inserted because one or more tables already contain rows. Use a fresh database or clear the sample tables first.',
+        1;
 END;
 
 BEGIN TRY
