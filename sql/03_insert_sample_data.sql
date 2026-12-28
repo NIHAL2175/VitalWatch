@@ -43,7 +43,8 @@ BEGIN TRY
         (N'Kabir', N'Nair', 9, N'Monitored');
 
     INSERT INTO dbo.Patient (FirstName, LastName, WardID)
-    VALUES (N'Priya', N'Fernandez', 10);
+    VALUES
+        (N'Priya', N'Fernandez', 10);
 
     INSERT INTO dbo.Device (PatientID, DeviceType)
     VALUES
@@ -84,7 +85,8 @@ BEGIN TRY
         (9, N'Medium', DATEADD(MINUTE, -6, SYSUTCDATETIME()), N'Open', NULL);
 
     INSERT INTO dbo.Alert (PatientID, Severity, TriggeredAt, AcknowledgedBy)
-    VALUES (10, N'High', SYSUTCDATETIME(), NULL);
+    VALUES
+        (10, N'High', SYSUTCDATETIME(), NULL);
 
     INSERT INTO dbo.CareTeamAssignment (PatientID, NurseID, AssignedFrom)
     VALUES
@@ -102,13 +104,18 @@ BEGIN TRY
     ;WITH ReadingTicks AS
     (
         SELECT n
-        FROM (VALUES (1),(2),(3),(4),(5),(6),(7),(8),(9),(10)) AS v(n)
+        FROM (VALUES
+            (1),(2),(3),(4),(5),
+            (6),(7),(8),(9),(10)
+        ) AS v(n)
     )
-    INSERT INTO dbo.VitalReading (DeviceID, VitalType, ReadingValue, RecordedAt)
+    INSERT INTO dbo.VitalReading
+        (DeviceID, VitalType, ReadingValue, RecordedAt)
     SELECT
         d.DeviceID,
         CASE
-            WHEN d.DeviceType = N'Heart Rate Monitor' THEN N'HeartRate'
+            WHEN d.DeviceType = N'Heart Rate Monitor'
+                THEN N'HeartRate'
             ELSE N'SpO2'
         END,
         CASE
@@ -116,22 +123,51 @@ BEGIN TRY
                 THEN CAST(68 + ((d.DeviceID * 3 + rt.n * 2) % 42) AS DECIMAL(6,2))
             ELSE CAST(94 + ((d.DeviceID + rt.n) % 6) AS DECIMAL(6,2))
         END,
-        DATEADD(MINUTE, -((rt.n - 1) * 3), DATEADD(SECOND, -(d.DeviceID % 7), SYSUTCDATETIME()))
+        DATEADD(
+            MINUTE,
+            -((rt.n - 1) * 3),
+            DATEADD(SECOND, -(d.DeviceID % 7), SYSUTCDATETIME())
+        )
     FROM dbo.Device AS d
     CROSS JOIN ReadingTicks AS rt;
 
     COMMIT TRANSACTION;
+
+    PRINT 'Sample data inserted successfully.';
+
 END TRY
 BEGIN CATCH
+
     IF @@TRANCOUNT > 0
         ROLLBACK TRANSACTION;
+
     THROW;
+
 END CATCH;
 
-SELECT N'Ward' AS TableName, COUNT_BIG(*) AS RowCount FROM dbo.Ward
-UNION ALL SELECT N'Patient', COUNT_BIG(*) FROM dbo.Patient
-UNION ALL SELECT N'Device', COUNT_BIG(*) FROM dbo.Device
-UNION ALL SELECT N'VitalReading', COUNT_BIG(*) FROM dbo.VitalReading
-UNION ALL SELECT N'Alert', COUNT_BIG(*) FROM dbo.Alert
-UNION ALL SELECT N'CareTeamAssignment', COUNT_BIG(*) FROM dbo.CareTeamAssignment;
+SELECT
+    N'Ward' AS TableName,
+    COUNT_BIG(*) AS TotalRecords
+FROM dbo.Ward
+
+UNION ALL
+
+SELECT N'Patient', COUNT_BIG(*) FROM dbo.Patient
+
+UNION ALL
+
+SELECT N'Device', COUNT_BIG(*) FROM dbo.Device
+
+UNION ALL
+
+SELECT N'VitalReading', COUNT_BIG(*) FROM dbo.VitalReading
+
+UNION ALL
+
+SELECT N'Alert', COUNT_BIG(*) FROM dbo.Alert
+
+UNION ALL
+
+SELECT N'CareTeamAssignment', COUNT_BIG(*) FROM dbo.CareTeamAssignment;
+
 GO
