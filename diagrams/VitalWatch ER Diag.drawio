@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="OpenAI">
   <diagram id="vitalwatch-chen-connected" name="VitalWatch Chen ER Diagram">
-    <mxGraphModel dx="4059" dy="1654" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1850" math="0" shadow="0">
+    <mxGraphModel dx="3755" dy="1530" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1850" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -92,7 +92,7 @@
           <mxGeometry height="30" width="36" x="1250" y="740" as="geometry" />
         </mxCell>
         <mxCell id="card_pc_n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;N&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="36" x="1250" y="1290" as="geometry" />
+          <mxGeometry height="30" width="36" x="1309" y="1290" as="geometry" />
         </mxCell>
         <mxCell id="card_dv_1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#0f172a;" value="&lt;b&gt;1&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="36" x="2180" y="740" as="geometry" />
