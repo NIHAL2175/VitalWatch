@@ -1,10 +1,10 @@
 <mxfile host="app.diagrams.net" agent="OpenAI">
   <diagram id="vitalwatch-chen-connected" name="VitalWatch Chen ER Diagram">
-    <mxGraphModel dx="3095" dy="1530" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1850" math="0" shadow="0">
+    <mxGraphModel dx="4059" dy="1654" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1850" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#123b66;strokeColor=#123b66;strokeWidth=2;fontColor=#ffffff;fontSize=28;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;VitalWatch – Chen Entity Relationship Diagram&lt;/b&gt;" vertex="1">
+        <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#123b66;strokeColor=#123b66;strokeWidth=2;fontColor=#ffffff;fontSize=28;fontStyle=1;align=center;verticalAlign=middle;" value="&lt;b&gt;VitalWatch – Entity Relationship Diagram&lt;/b&gt;" vertex="1">
           <mxGeometry height="78" width="1400" x="650" y="35" as="geometry" />
         </mxCell>
         <mxCell id="ent_ward" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2.5;fontColor=#0f172a;fontStyle=1;fontSize=18;align=center;verticalAlign=middle;" value="&lt;b&gt;WARD&lt;/b&gt;" vertex="1">
