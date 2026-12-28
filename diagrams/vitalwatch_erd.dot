@@ -1,0 +1,70 @@
+digraph VitalWatchERD {
+  graph [rankdir=LR, splines=ortho, nodesep=0.65, ranksep=0.9, bgcolor="white", pad=0.25, label="VitalWatchDB - Entity Relationship Diagram", labelloc="t", fontsize=20, fontname="Arial"];
+  node [shape=plain, fontname="Arial"];
+  edge [fontname="Arial", fontsize=10, color="#334155", penwidth=1.4, arrowsize=0.8];
+
+  Patient [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7">
+      <TR><TD BGCOLOR="#1D4ED8"><FONT COLOR="white"><B>PATIENT</B></FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><B>PK</B> PatientID INT IDENTITY</TD></TR>
+      <TR><TD ALIGN="LEFT">FirstName NVARCHAR(50)</TD></TR>
+      <TR><TD ALIGN="LEFT">LastName NVARCHAR(50)</TD></TR>
+      <TR><TD ALIGN="LEFT">WardID INT</TD></TR>
+      <TR><TD ALIGN="LEFT">Status NVARCHAR(20)</TD></TR>
+    </TABLE>
+  >];
+  Ward [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7">
+      <TR><TD BGCOLOR="#0F766E"><FONT COLOR="white"><B>WARD</B></FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><B>PK</B> WardID INT IDENTITY</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>UQ</B> WardName NVARCHAR(100)</TD></TR>
+    </TABLE>
+  >];
+  Device [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7">
+      <TR><TD BGCOLOR="#1D4ED8"><FONT COLOR="white"><B>DEVICE</B></FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><B>PK</B> DeviceID INT IDENTITY</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>FK</B> PatientID INT</TD></TR>
+      <TR><TD ALIGN="LEFT">DeviceType NVARCHAR(30)</TD></TR>
+      <TR><TD ALIGN="LEFT">Status NVARCHAR(20)</TD></TR>
+    </TABLE>
+  >];
+  VitalReading [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7">
+      <TR><TD BGCOLOR="#1D4ED8"><FONT COLOR="white"><B>VITAL READING</B></FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><B>PK</B> ReadingID BIGINT IDENTITY</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>FK</B> DeviceID INT</TD></TR>
+      <TR><TD ALIGN="LEFT">VitalType NVARCHAR(20)</TD></TR>
+      <TR><TD ALIGN="LEFT">ReadingValue DECIMAL(6,2)</TD></TR>
+      <TR><TD ALIGN="LEFT">RecordedAt DATETIME2(6)</TD></TR>
+    </TABLE>
+  >];
+  Alert [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7">
+      <TR><TD BGCOLOR="#1D4ED8"><FONT COLOR="white"><B>ALERT</B></FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><B>PK</B> AlertID INT IDENTITY</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>FK</B> PatientID INT</TD></TR>
+      <TR><TD ALIGN="LEFT">Severity NVARCHAR(20)</TD></TR>
+      <TR><TD ALIGN="LEFT">TriggeredAt DATETIME2(6)</TD></TR>
+      <TR><TD ALIGN="LEFT">Status NVARCHAR(20)</TD></TR>
+      <TR><TD ALIGN="LEFT">AcknowledgedBy INT</TD></TR>
+    </TABLE>
+  >];
+  CareTeamAssignment [label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7">
+      <TR><TD BGCOLOR="#1D4ED8"><FONT COLOR="white"><B>CARE TEAM ASSIGNMENT</B></FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><B>PK</B> AssignmentID INT IDENTITY</TD></TR>
+      <TR><TD ALIGN="LEFT"><B>FK</B> PatientID INT</TD></TR>
+      <TR><TD ALIGN="LEFT">NurseID INT</TD></TR>
+      <TR><TD ALIGN="LEFT">AssignedFrom DATE</TD></TR>
+    </TABLE>
+  >];
+  SpecNote [shape=note, style=filled, fillcolor="#FEF3C7", color="#D97706", fontname="Arial", label="Specification note:\nPatient.WardID is listed, but\nnot defined as an FK in Sections 3.1-3.2.\nConfirm with trainer before adding it."];
+
+  Patient -> Device [label="1 to 0..many"];
+  Device -> VitalReading [label="1 to 0..many"];
+  Patient -> Alert [label="1 to 0..many"];
+  Patient -> CareTeamAssignment [label="1 to 0..many"];
+  Patient -> SpecNote [style=dashed, arrowhead=none, color="#D97706"];
+  Ward -> SpecNote [style=dashed, arrowhead=none, color="#D97706"];
+}

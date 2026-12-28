@@ -1,0 +1,44 @@
+erDiagram
+    PATIENT ||--o{ DEVICE : owns
+    DEVICE ||--o{ VITAL_READING : generates
+    PATIENT ||--o{ ALERT : triggers
+    PATIENT ||--o{ CARE_TEAM_ASSIGNMENT : receives
+
+    WARD {
+        int WardID PK
+        string WardName UK
+    }
+    PATIENT {
+        int PatientID PK
+        string FirstName
+        string LastName
+        int WardID
+        string Status
+    }
+    DEVICE {
+        int DeviceID PK
+        int PatientID FK
+        string DeviceType
+        string Status
+    }
+    VITAL_READING {
+        bigint ReadingID PK
+        int DeviceID FK
+        string VitalType
+        decimal ReadingValue
+        datetime2 RecordedAt
+    }
+    ALERT {
+        int AlertID PK
+        int PatientID FK
+        string Severity
+        datetime2 TriggeredAt
+        string Status
+        int AcknowledgedBy
+    }
+    CARE_TEAM_ASSIGNMENT {
+        int AssignmentID PK
+        int PatientID FK
+        int NurseID
+        date AssignedFrom
+    }
